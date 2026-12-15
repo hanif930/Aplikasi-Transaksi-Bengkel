@@ -1,0 +1,92 @@
+/* Custom Theme Styling for AutoBengkel Pro */
+:root {
+    --primary-color: #0d6efd;
+    --primary-dark: #0a58ca;
+    --dark-bg: #1e293b;
+    --light-bg: #f8fafc;
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+}
+
+body {
+    background-color: #f1f5f9;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #334155;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+
+.badge {
+    padding: 0.5em 0.75em;
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+/* Queue Board Card */
+.queue-box {
+    border-left: 5px solid #0d6efd;
+}
+.queue-box.in_progress {
+    border-left-color: #0d6efd;
+    background-color: #eff6ff;
+}
+.queue-box.testing {
+    border-left-color: #6f42c1;
+    background-color: #f5f3ff;
+}
+.queue-box.completed {
+    border-left-color: #198754;
+    background-color: #f0fdf4;
+}
+
+/* Printable Invoice */
+@media print {
+    body {
+        background-color: #fff !important;
+        color: #000 !important;
+    }
+    .no-print, .navbar, footer, .btn {
+        display: none !important;
+    }
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+    .print-only {
+        display: block !important;
+    }
+}

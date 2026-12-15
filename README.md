@@ -1,5 +1,3 @@
-# Aplikasi-Transaksi-Bengkel
-Aplikasi untuk mengelola pencatatan bengkel
 # AutoBengkel Pro - Sistem Informasi Manajemen Bengkel Berbasis PHP Native MVC
 
 Aplikasi Web Manajemen Bengkel Mobil & Motor yang dibangun menggunakan arsitektur **PHP Native MVC (Model-View-Controller)** dengan operasi **CRUD lengkap**, antarmuka responsif modern (Bootstrap 5, FontAwesome 6), dan integrasi basis data MySQL (PDO).
@@ -125,4 +123,5 @@ Semua akun demo di bawah ini menggunakan password: `admin123`
 | Role | Username | Password | Deskripsi Hak Akses |
 | :--- | :--- | :--- | :--- |
 | **Super Admin** | `admin` | `admin123` | Akses penuh: manajemen antrean & check-in, buat SPK, kasir invoice, data pelanggan & riwayat servis, inventaris stok sparepart & mutasi barang, laporan keuangan lengkap. |
-| **Mekanik** | `budi_mekanik` | `admin123` | Akses teknisi: tampilan tugas servis yang ditugaskan, upgrade progres pengerjaan, dan pengambilan suku cadang dari gudang. |
+| **Mekanik Senior** | `budi_mekanik` | `admin123` | Akses teknisi: tampilan tugas servis yang ditugaskan, upgrade progres pengerjaan, dan pengambilan suku cadang dari gudang. |
+| **Mekanik** | `agus_mekanik` | `admin123` | Akses teknisi pengerjaan servis kendaraan. |
