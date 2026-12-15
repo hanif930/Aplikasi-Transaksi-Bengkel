@@ -125,4 +125,4 @@ Semua akun demo di bawah ini menggunakan password: `admin123`
 | Role | Username | Password | Deskripsi Hak Akses |
 | :--- | :--- | :--- | :--- |
 | **Super Admin** | `admin` | `admin123` | Akses penuh: manajemen antrean & check-in, buat SPK, kasir invoice, data pelanggan & riwayat servis, inventaris stok sparepart & mutasi barang, laporan keuangan lengkap. |
-| **Mekanik ** | `budi_mekanik` | `admin123` | Akses teknisi: tampilan tugas servis yang ditugaskan, upgrade progres pengerjaan, dan pengambilan suku cadang dari gudang. |
+| **Mekanik** | `budi_mekanik` | `admin123` | Akses teknisi: tampilan tugas servis yang ditugaskan, upgrade progres pengerjaan, dan pengambilan suku cadang dari gudang. |
